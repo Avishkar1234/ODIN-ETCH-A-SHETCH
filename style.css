@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(93, 240, 93);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1 0;
+    width: 160px;
+    box-sizing: border-box;
+    font-size: 8px;
+}
+
+.boxDiv {
+    width: 10px;
+    height: 10px;
+    background-color: red;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
