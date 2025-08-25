@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(93, 240, 93);
+    background-color: rgb(184, 252, 145);
 }
 
 .container {
@@ -14,7 +14,7 @@ body{
 .boxDiv {
     width: 10px;
     height: 10px;
-    background-color: red;
+    background-color: rgb(255, 255, 255);
     border: 1px solid black;
     box-sizing: border-box;
 }
